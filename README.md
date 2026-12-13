@@ -2,15 +2,23 @@
 
 让洛天依住进桌面。她会骑木马、踢毽子、对着屏幕碎碎念，还会唱出带着音符的泡泡。这个非官方同人包配合 [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) 插件使用。
 
-**[下载完整包 v1.1.0 · 约 221 MiB](https://github.com/Oallay2/dsh-pet-luotianyi/releases/download/v1.1.0/dsh-pet-luotianyi-v1.1.0.zip)**　·　[发布页](https://github.com/Oallay2/dsh-pet-luotianyi/releases/latest)　·　[全部动作](ACTIONS.md)　·　[10 秒动画预览](https://github.com/Oallay2/dsh-pet-luotianyi/raw/refs/heads/main/docs/preview.mp4)
+**[下载高清完整包 v1.2.0 · 约 494 MiB](https://github.com/Oallay2/dsh-pet-luotianyi/releases/download/v1.2.0/dsh-pet-luotianyi-v1.2.0.zip)**　·　[发布页](https://github.com/Oallay2/dsh-pet-luotianyi/releases/latest)　·　[全部动作](ACTIONS.md)　·　[10 秒动画预览](https://github.com/Oallay2/dsh-pet-luotianyi/raw/refs/heads/main/docs/preview.mp4)
 
 | 内容 | 包含的素材 |
 | --- | --- |
-| 106 段透明动画 | 待机、点击、拖拽、移动、工作状态、余额和随机表演 |
+| 106 段 720p 透明动画 | 待机、点击、拖拽、移动、工作状态、余额和随机表演 |
 | 27 张 Q 版表情 | 聊天与碎碎念共用的透明配图，含倾听、鼓励、害羞、哼歌和分享点心等反应 |
 | 洛天依人设 | 虚拟歌手的说话风格、显示名和表情描述，随包提供独立的初始配置 |
 
 [![骑木马、荡秋千、重力压缩、写代码、悠闲哼歌及堆雪人六段动作同屏预览](docs/preview.jpg)](https://github.com/Oallay2/dsh-pet-luotianyi/raw/refs/heads/main/docs/preview.mp4)
+
+### 放大看细节
+
+106 段动作都直接从 1280 × 720 的三维透明原帧编码。下图对比了同一帧的局部放大效果，左侧为原始渲染，中间为 360p 版，右侧为本次的 720p 版。留意眼睛高光、刘海和发饰的轮廓。
+
+![洛天依待机、哼歌和骑木马的清晰度对比](docs/clarity.png)
+
+桌宠大小按整幅画面的宽度计算。可以先试试宽度 800，再按屏幕缩放调整。画面放大超过片源分辨率后，细节仍会逐渐变软。
 
 ### 聊天表情
 
@@ -18,7 +26,9 @@
 
 ## Windows 安装
 
-> 在 [Releases](https://github.com/Oallay2/dsh-pet-luotianyi/releases/latest) 里下载 **`dsh-pet-luotianyi-v1.1.0.zip`**。GitHub 自动生成的 `Source code` 和绿色 Code 按钮里的 ZIP 只有文档、预览和校验清单。
+> 在 [Releases](https://github.com/Oallay2/dsh-pet-luotianyi/releases/latest) 里下载 **`dsh-pet-luotianyi-v1.2.0.zip`**。GitHub 自动生成的 `Source code` 和绿色 Code 按钮里的 ZIP 只有文档、预览和校验清单。
+
+如果正在使用 v1.1.0，想保留个人设置和聊天记录，请先退出应用，把原来的 `dsh-pet\main-animation\webm` 文件夹改名备份，再从完整包复制同路径的 `webm` 文件夹即可。重开应用后生效。首次安装请按下面的步骤操作。
 
 ### 1. 启用插件
 
@@ -69,12 +79,12 @@
 
 ## 兼容性和校验
 
-本包按 Windows、DeepSeek Harness `0.2.1-rc.2`、dsh-pet `0.3.7` 的目录和配置读取逻辑核验。动画为 640 × 360、24 帧/秒、VP9 透明 WebM，表情为 384 × 384 透明 PNG。无需安装 Blender。
+本包按 Windows、DeepSeek Harness `0.2.1-rc.2`、dsh-pet `0.3.7` 的目录和配置读取逻辑核验。动画为 1280 × 720、24 帧/秒、VP9 透明 WebM，表情为 384 × 384 透明 PNG。无需安装 Blender。
 
 下载后可在所在文件夹打开 PowerShell 计算安装包的 SHA-256，与发布页比对。包内另有 [134 个文件的校验值](SHA256SUMS.txt)。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\dsh-pet-luotianyi-v1.1.0.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\dsh-pet-luotianyi-v1.2.0.zip
 ```
 
 ## 制作与使用范围
