@@ -28,7 +28,7 @@
 
 > 在 [Releases](https://github.com/Oallay2/dsh-pet-luotianyi/releases/latest) 里下载 **`dsh-pet-luotianyi-v1.2.0.zip`**。GitHub 自动生成的 `Source code` 和绿色 Code 按钮里的 ZIP 只有文档、预览和校验清单。
 
-如需保留已有的个性化设置，请先备份主配置。左右镜像由主配置中的 `animations.categories` 控制，仅换视频不会改变文字方向。
+**已安装洛天依桌宠，只想修正镜像文字？** 打开[正向播放分类配置](config/categories.json)，无需重新下载完整包。退出应用并备份 `dsh-pet/main-config.jsonc`，在文本编辑器中只把 `animations.categories` 的数组替换为链接里的数组，保存后重新打开应用。保留其他字段。如果原来没有 `animations` 字段，请改用[完整的动画字段值](config/animations.json)，在配置最外层添加 `"animations"` 作为键，对应的值为该文件里的整个对象。两个文件都是配置片段，请勿直接覆盖整个主配置。若已有自定义动作分类，请只合并涉及的动作，保留自己的分类。
 
 ### 1. 启用插件
 
