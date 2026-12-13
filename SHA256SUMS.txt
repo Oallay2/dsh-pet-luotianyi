@@ -131,4 +131,4 @@ e00392a8be4dbf842022d2938c4fdd56ded8de81325f367e5336ca5a2c7d9e7d  dsh-pet/memes/
 34037a67717f36fb2bc0a1c0cf5ff1ffe663b0806779747ebd419282ea24ba9f  dsh-pet/memes/蒸笼开饭.png
 5090fffd9bee20f584f41f43d1b69acb1ab3c0167d7b8dc9b4d14553c0844332  dsh-pet/memes/解开魔方.png
 73dadb62e918d526642dcfaddeb29d0d0e36ceb0cd890838610ddc81fc1da602  dsh-pet/memes/元气登场.png
-a69e41f38fb577aa0bed6fb29f56a7a12bca3584e8408d95d947f75174139228  dsh-pet/main-config.jsonc
+8321ce6948c25a4223d5cb9d7defa8bfcd5a2493b5c82715332254c6ef996ebc  dsh-pet/main-config.jsonc
